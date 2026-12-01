@@ -1,0 +1,10 @@
+Cyclones in either database: 9
+In both databases: 6
+Only in EM-DAT: gulab, shaheen
+Only in Wikimpacts: burevi
+Damage agreement among events in both:
+damage_agreement
+agree (within 20%)                             3
+substantial difference (factor 1.5 or more)    2
+not comparable                                 1
+Wikimpacts events with 'San Francisco' in affected areas: 6 of 7

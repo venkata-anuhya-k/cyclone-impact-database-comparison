@@ -1,0 +1,10 @@
+cyclone,in_emdat,in_wikimpacts,deaths_emdat,deaths_wikimpacts,damage_ratio_wiki_to_emdat,damage_agreement,wiki_san_francisco_artefact
+amphan,True,True,90.0,133.0,1.9517862546494673,substantial difference (factor 1.5 or more),True
+burevi,False,True,,11.0,,not comparable,True
+gulab,True,False,20.0,,,not comparable,
+jawad,True,True,5.0,2.0,,not comparable,False
+nisarga,True,True,6.0,6.0,0.956487570378315,agree (within 20%),True
+nivar,True,True,14.0,14.0,6.594116834012632,substantial difference (factor 1.5 or more),True
+shaheen,True,False,7.0,,,not comparable,
+tauktae,True,True,198.0,348.0,1.1873250018035784,agree (within 20%),True
+yaas,True,True,19.0,20.0,0.9742699403508585,agree (within 20%),True

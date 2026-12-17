@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Cyclone impact database comparison: EM-DAT vs Wikimpacts 1.0 (India, 2020–2021)"
+version: 1.0.0
+date-released: 2026-12-17
+authors:
+  - family-names: Kavalakuntla
+    given-names: Venkata Anuhya
+    orcid: "https://orcid.org/0009-0007-1109-9041"
+abstract: >-
+  A small, reproducible comparison of how EM-DAT and Wikimpacts 1.0 record the
+  tropical cyclones that affected India in 2020–2021: coverage, agreement on
+  deaths and economic damage, and plausibility of affected locations. Raw data
+  are not included because of their licence terms.
+keywords:
+  - disaster impact data
+  - tropical cyclones
+  - EM-DAT
+  - Wikimpacts
+  - India
+  - natural hazards
+license: MIT
+repository-code: "https://github.com/venkata-anuhya-k/cyclone-impact-database-comparison"
